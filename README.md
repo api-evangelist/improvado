@@ -72,11 +72,26 @@ Improvado is a marketing intelligence and AI-agent platform that connects, extra
 
 Everything profiled for Improvado is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/improvado/](https://apis.io/providers/improvado/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (18)
 
-- [Improvado Embedded API v3](https://apis.io/apis/improvado/improvado-embedded-api-v3/) — Workspace-scoped REST API for embedding Improvado's data extraction, transformation, and load pipeline into agency and platform products. Manages data…
 - [Improvado Customer MCP](https://apis.io/apis/improvado/improvado-customer-mcp/) — Hosted, remote Model Context Protocol server exposing Improvado's marketing data platform to any MCP client (Claude, ChatGPT/Codex, Gemini CLI, Antigravity,…
-- [Improvado Ask API](https://apis.io/apis/improvado/improvado-ask-api/) — The Ask API from Improvado — 1 operation(s) for ask.
+- [Improvado Accounts API](https://apis.io/apis/improvado/improvado-accounts-api/) — Manage connection accounts from which data is extracted. Accounts represent specific accounts within a data source platform. Each account is associated with…
+- [Improvado Authentication API](https://apis.io/apis/improvado/improvado-authentication-api/) — Authentication and authorization endpoints for the Improvado Embedded API. Authentication supports Basic Auth (username:password) for initial token…
+- [Improvado Automated Recipes API](https://apis.io/apis/improvado/improvado-automated-recipes-api/) — Deploy and operate automated recipes through the v3.1 API. An automated recipe turns a template into a SQL view in your workspace destination, built from…
+- [Improvado Data source connections API](https://apis.io/apis/improvado/improvado-data-source-connections-api/) — Manage connections to data sources for authentication and data access. Connections handle authentication with data sources and maintain the credentials…
+- [Improvado Data sources API](https://apis.io/apis/improvado/improvado-data-sources-api/) — Browse and configure available data sources for extraction. Data sources represent the marketing platforms, advertising networks, analytics tools, and other…
+- [Improvado Data tables API](https://apis.io/apis/improvado/improvado-data-tables-api/) — Manage data tables where extracted data is stored and organized. Data tables serve as centralized storage for extracted data. All extractions created from…
+- [Improvado Destination connections API](https://apis.io/apis/improvado/improvado-destination-connections-api/) — Configure and manage connections to destinations for data loading. Destination connections define how and where data should be loaded within a destination…
+- [Improvado Destinations API](https://apis.io/apis/improvado/improvado-destinations-api/) — Manage available destination options where Improvado can load your data. Destinations represent the target systems where extracted and transformed data is…
+- [Improvado Extraction templates API](https://apis.io/apis/improvado/improvado-extraction-templates-api/) — Work with predefined templates that define what data to extract from a data source. Extract templates are blueprints that specify: - Available fields from a…
+- [Improvado Extracts API](https://apis.io/apis/improvado/improvado-extracts-api/) — Create and manage data extraction orders that pull data from connected sources. An extract represents a configured instance of data extraction with specific…
+- [Improvado Iframe API](https://apis.io/apis/improvado/improvado-iframe-api/) — Generate secure iframe URLs for embedded UI components. iframe endpoints provide secure, embeddable UI components for: - Creating and managing data source…
+- [Improvado Loads API](https://apis.io/apis/improvado/improvado-loads-api/) — Configure and manage data loading from data tables to destinations. Load orders define the rules and settings for how data moves from Improvado's data…
+- [Improvado Recipes API](https://apis.io/apis/improvado/improvado-recipes-api/) — Work with pre-built recipes that automate common data pipeline workflows. Recipes are templated workflows that combine multiple API operations into reusable…
+- [Improvado Roles API](https://apis.io/apis/improvado/improvado-roles-api/) — Manage custom workspace roles and inspect the available permission catalog. Each agency ships with a fixed set of system roles (Workspace Admin, Editor,…
+- [Improvado Webhooks API](https://apis.io/apis/improvado/improvado-webhooks-api/) — Manage webhook endpoints that receive event notifications from Improvado. Webhooks let your application react to platform events (extraction completion,…
+- [Improvado Workspaces API](https://apis.io/apis/improvado/improvado-workspaces-api/) — Manage workspaces that provide isolated environments for organizing resources. Workspaces are fundamental to multi-tenancy in Improvado's Embedded API. Each…
+- [Improvado Dashboards API](https://apis.io/apis/improvado/improvado-dashboards-api/) — List published Dashboard templates, create Dashboards from them in a workspace, and issue temporary, read-only URLs for embedding Dashboards on external…
 
 ### Published properties
 
@@ -94,11 +109,76 @@ Model Context Protocol servers that expose the API to agents.
 
 - [Improvado Customer MCP](https://apis.io/servers/improvado/improvado-customer/)
 
-#### Overlays (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Improvado Agentic Access](https://apis.io/agentic-access/improvado/improvado-agentic-access/)
+
+#### JSON Schema (52)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/improvado/improvado-account/)
+- [AutomatedRecipeCreateResponse](https://apis.io/schemas/improvado/improvado-automated-recipe-create-response/)
+- [AutomatedRecipeDetail](https://apis.io/schemas/improvado/improvado-automated-recipe-detail/)
+- [AutomatedRecipeExtractions](https://apis.io/schemas/improvado/improvado-automated-recipe-extractions/)
+- [AutomatedRecipeTemplateDetail](https://apis.io/schemas/improvado/improvado-automated-recipe-template-detail/)
+- [AutomatedRecipeUpdateRequest](https://apis.io/schemas/improvado/improvado-automated-recipe-update-request/)
+- [Connection](https://apis.io/schemas/improvado/improvado-connection/)
+- [ConnectionAccountPageV31](https://apis.io/schemas/improvado/improvado-connection-account-page-v31/)
+- [CustomSettingOptionsRequest](https://apis.io/schemas/improvado/improvado-custom-setting-options-request/)
+- [Dashboard](https://apis.io/schemas/improvado/improvado-dashboard/)
+- [DataTableDetail](https://apis.io/schemas/improvado/improvado-data-table-detail/)
+- [DeleteRoleResponse](https://apis.io/schemas/improvado/improvado-delete-role-response/)
+- [DestinationConnection](https://apis.io/schemas/improvado/improvado-destination-connection/)
+- [ExternalAuthLinkListItem](https://apis.io/schemas/improvado/improvado-external-auth-link-list-item/)
+- [ExternalAuthLinksCreateRequest](https://apis.io/schemas/improvado/improvado-external-auth-links-create-request/)
+- [ExternalAuthLinksCreateResponse](https://apis.io/schemas/improvado/improvado-external-auth-links-create-response/)
+- [Extract](https://apis.io/schemas/improvado/improvado-extract/)
+- [ExtractTemplate](https://apis.io/schemas/improvado/improvado-extract-template/)
+- [ExtractTemplateCreateRequest](https://apis.io/schemas/improvado/improvado-extract-template-create-request/)
+- [ExtractTemplatePreviewRequest](https://apis.io/schemas/improvado/improvado-extract-template-preview-request/)
+- [ExtractTemplateValidationRequest](https://apis.io/schemas/improvado/improvado-extract-template-validation-request/)
+- [Load](https://apis.io/schemas/improvado/improvado-load/)
+- [MigrateWideExtractRequest](https://apis.io/schemas/improvado/improvado-migrate-wide-extract-request/)
+- [PaginatedAccountList](https://apis.io/schemas/improvado/improvado-paginated-account-list/)
+- [PaginatedAutomatedRecipeTemplateList](https://apis.io/schemas/improvado/improvado-paginated-automated-recipe-template-list/)
+- …and 27 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Improvado Context](https://apis.io/jsonld/improvado/improvado-context/)
+
+#### Overlays (17)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Improvado Accounts Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-accounts-api-phrasing-overlay/)
 - [Improvado Agent Ask Overlay](https://apis.io/overlays/improvado/improvado-agent-ask-overlay/)
+- [Improvado Authentication Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-authentication-api-phrasing-overlay/)
+- [Improvado Automated Recipes Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-automated-recipes-api-phrasing-overlay/)
+- [Improvado Data Source Connections Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-data-source-connections-api-phrasing-overlay/)
+- [Improvado Data Sources Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-data-sources-api-phrasing-overlay/)
+- [Improvado Data Tables Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-data-tables-api-phrasing-overlay/)
+- [Improvado Destination Connections Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-destination-connections-api-phrasing-overlay/)
+- [Improvado Destinations Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-destinations-api-phrasing-overlay/)
+- [Improvado Extraction Templates Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-extraction-templates-api-phrasing-overlay/)
+- [Improvado Extracts Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-extracts-api-phrasing-overlay/)
+- [Improvado Iframe Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-iframe-api-phrasing-overlay/)
+- [Improvado Loads Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-loads-api-phrasing-overlay/)
+- [Improvado Recipes Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-recipes-api-phrasing-overlay/)
+- [Improvado Roles Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-roles-api-phrasing-overlay/)
+- [Improvado Webhooks Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-webhooks-api-phrasing-overlay/)
+- [Improvado Workspaces Api Phrasing Overlay](https://apis.io/overlays/improvado/improvado-workspaces-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Improvado API Rules](https://apis.io/rules/improvado/improvado-rules/)
 
 #### Security (4)
 
@@ -115,17 +195,24 @@ The permissions the API asks for.
 
 - [Improvado Scopes](https://apis.io/scopes/improvado/improvado-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Improvado Plans Pricing](https://apis.io/plans/improvado/improvado-plans-pricing/)
+- [Improvado Price Estimates](https://apis.io/plans/improvado/improvado-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Improvado Rate Limits](https://apis.io/rate-limits/improvado/improvado-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Improvado Finops](https://apis.io/finops/improvado/improvado-finops/)
 
 ## Where to find this API
 
